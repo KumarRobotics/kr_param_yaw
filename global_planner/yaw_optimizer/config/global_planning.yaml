@@ -1,0 +1,59 @@
+MapTopic:                   '/global_map'
+
+TargetTopic:                '/move_base_simple/goal'
+
+DilateRadius:               0.2
+
+VoxelWidth:                 0.1
+
+MapBound:                   [-10.0, 10.0, -10.0, 10.0, 0.0, 5.0] # not use for learning
+
+TimeoutRRT:                 0.02
+
+MaxVelMag:                  3.0
+
+MaxBdrMag:                  6.0
+
+MaxTiltAngle:               1.05
+
+MinThrust:                  2.0
+
+MaxThrust:                  12.0
+
+VehicleMass:                0.61
+
+GravAcc:                    9.8
+
+HorizDrag:                  0.70
+
+VertDrag:                   0.80
+
+ParasDrag:                  0.01
+
+SpeedEps:                   0.0001
+
+WeightT:                    5.0
+
+ChiVec:                     [1.0e+4, 1.0e+4, 1.0e+4, 1.0e+4, 1.0e+5]
+
+SmoothingEps:               1.0e-2
+
+IntegralIntervs:            20
+
+RelCostTol:                 1.0e-4
+
+ProblemMode:                0
+# 0: start-to-goal
+# 1: exploration (passing multiple waypoints)
+
+UseYaw:                     true
+
+MaxYawDevi:                 1.0
+
+MaxYawRate:                 2.5
+
+YawRk:                      0.2
+
+YawRb:                      1.0
+
+problemSize:                0

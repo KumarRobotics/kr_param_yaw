@@ -1,0 +1,8 @@
+[submodule "third_party/GCOPTER"]
+	path = third_party/GCOPTER
+	url = https://github.com/ZJU-FAST-Lab/GCOPTER.git
+	ignore = untracked
+[submodule "third_party/kr_param_map"]
+	path = third_party/kr_param_map
+	url = https://github.com/KumarRobotics/kr_param_map.git
+	ignore = untracked
